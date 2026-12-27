@@ -10,3 +10,11 @@ int main()
 
     return 0;
 }
+/*
+Sample Output:
+Enter a number: 5
+The sum of first 5 natural numbers is: 15
+
+Time Complexity: O(1)
+Auxiliary Space Complexity: O(1)
+*/

@@ -10,3 +10,12 @@ for(int j=0; j<=i; j++){
         cout<<endl;
  }
 }
+/*
+Expected Output:
+*
+* *
+* * *
+
+Time Complexity: O(n^2)
+Auxiliary Space Complexity: O(1)
+*/

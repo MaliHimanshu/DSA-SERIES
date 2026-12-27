@@ -12,3 +12,12 @@ int main(){
         cout<<endl;
     }
 }
+/*
+Expected Output:
+A B C
+D E F
+G H I
+
+Time Complexity: O(n^2)
+Auxiliary Space Complexity: O(1)
+*/
