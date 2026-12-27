@@ -1,61 +1,36 @@
-﻿# DSA Series | From Logic to Mastery
+﻿# DSA SERIES | Think. Code. Optimize.
 
-![Language](https://img.shields.io/badge/Language-C%2B%2B-blue)
-![Status](https://img.shields.io/badge/Status-In%20Progress-green)
-![Focus](https://img.shields.io/badge/Focus-Problem%20Solving-orange)
+![Language](https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge)
+![Domain](https://img.shields.io/badge/Domain-DSA-orange?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active-green?style=for-the-badge)
 
-> Every problem solved is a step toward thinking like an engineer.
+## About
 
-## About This Repository
+A structured collection of Data Structures and Algorithms implemented in C++, focused on logical thinking, computational efficiency, and effective problem-solving.
 
-This repository documents my journey of mastering Data Structures and Algorithms using C++. It focuses on building strong programming fundamentals, developing efficient solutions, and improving logical thinking through consistent practice.
+Each solution emphasizes readability, correctness, and algorithmic complexity.
 
-## Learning Roadmap
+## Key Features
 
-- [x] Programming Fundamentals
-- [ ] Pattern Programming (In Progress)
-- [ ] Arrays
-- [ ] Strings
-- [ ] Searching and Sorting
-- [ ] Recursion
-- [ ] Backtracking
-- [ ] Linked Lists
-- [ ] Stacks and Queues
-- [ ] Trees
-- [ ] Binary Search Trees
-- [ ] Heaps
-- [ ] Graphs
-- [ ] Greedy Algorithms
-- [ ] Dynamic Programming
-- [ ] Tries
+- Structured, topic-wise organization
+- Clean and readable C++ implementations
+- Expected output for each program
+- Time and space complexity analysis
+- Fundamental and advanced problem-solving techniques
 
 ## Repository Structure
 
-| Folder | Description |
-|--------|-------------|
-| [01-Basics](./01-Basics) | C++ programming fundamentals |
-| [02-Patterns](./02-Patterns) | Pattern-based logical problems |
+| Directory | Description |
+|-----------|-------------|
+| [01-Basics](./01-Basics) | Programming fundamentals |
+| [02-Patterns](./02-Patterns) | Mathematical and logical patterns |
 
-## Solution Format
+## Technologies
 
-Each documented program includes:
-
-- C++ source code
-- Expected output
-- Time complexity analysis
-- Auxiliary space complexity analysis
-
-## Objectives
-
-- Strengthen problem-solving skills.
-- Understand algorithmic efficiency.
-- Write clean and structured C++ code.
-- Prepare for technical interviews.
-- Maintain consistent coding practice.
-
-## Learning Resource
-
-Apna College - DSA with C++
+- C++
+- Standard Template Library (STL) as applicable
+- Git & GitHub
+- Visual Studio Code
 
 ## Author
 
@@ -65,4 +40,4 @@ Apna College - DSA with C++
 
 ---
 
-*One problem at a time. One concept stronger.*
+**Think logically. Code precisely. Optimize intelligently.**
