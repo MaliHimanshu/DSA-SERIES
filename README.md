@@ -16,6 +16,7 @@ This repository documents my journey of mastering Data Structures and Algorithms
 |--------|-------------|
 | [01-Basics](./01-Basics) | C++ programming fundamentals |
 | [02-Patterns](./02-Patterns) | Pattern-based logical problems |
+| [03-function](./03-function) | Function-based problem solving |
 
 ## Solution Format
 
